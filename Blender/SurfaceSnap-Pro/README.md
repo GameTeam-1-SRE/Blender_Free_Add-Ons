@@ -18,10 +18,11 @@ SurfaceSnap Pro projects decal meshes onto target surfaces and can conform the g
 - Source UV coordinate transfer; Blender Smart UV Project is the fallback when the source has no UV map.
 - Optional Boolean difference/cutter workflow.
 
-## Install
-1. Download the `SurfaceSnapPro_Blender5_v0.9.2_CompleteFootprintTopology.zip` package from the project release.
-2. In Blender, open **Edit → Preferences → Add-ons → Install from Disk** (wording may vary by Blender version).
-3. Select the ZIP, enable **SurfaceSnap Pro**, and open the 3D Viewport sidebar to find the SurfaceSnap panel.
+## Download and install
+[Download SurfaceSnap Pro v0.9.2 for Blender 5.x](Builds/SurfaceSnapPro_Blender5_v0.9.2_CompleteFootprintTopology.zip)
+
+1. In Blender, open **Edit → Preferences → Add-ons → Install from Disk** (wording may vary by Blender version).
+2. Select the downloaded ZIP, enable **SurfaceSnap Pro**, and open the 3D Viewport sidebar to find the SurfaceSnap panel.
 
 ## Basic workflow
 1. Prepare one or more source decal meshes and assign each its own Blender material.
@@ -32,11 +33,11 @@ SurfaceSnap Pro projects decal meshes onto target surfaces and can conform the g
 
 ## Compatibility and validation
 - Declared minimum Blender version: 5.0.0.
-- Intended for Blender 5.x; built/tested package target is Blender 5.3.
+- Intended for Blender 5.x; package target is Blender 5.3.
 - All Python modules in the ZIP pass Python syntax parsing. A live Blender 5.3 runtime/UI test has not been performed in this environment, so confirm operator context and visual results in Blender before production use.
 
 ## Package contents
-The release ZIP contains the `SurfaceSnapPro` add-on package with its `core`, `operators`, and `ui` modules, plus a README and changelog.
+The ZIP contains the `SurfaceSnapPro` add-on package with its `core`, `operators`, and `ui` modules, plus a README and changelog.
 
 ## License
 No explicit license file was included in the supplied v0.9.2 package. Please add a license before treating the source as formally open-source or redistributing it under a specific license.
